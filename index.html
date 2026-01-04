@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LRU Cache Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>LRU Cache Visualizer</h2>
+
+<div class="box">
+    <label>Cache Capacity:</label>
+    <input type="number" id="capacity">
+    <button onclick="initCache()">Initialize</button>
+</div>
+
+<div class="box">
+    <label>Key:</label>
+    <input type="text" id="key">
+    <label>Value:</label>
+    <input type="text" id="value">
+    <button onclick="putValue()">PUT</button>
+</div>
+
+<div class="box">
+    <label>Get Key:</label>
+    <input type="text" id="getKey">
+    <button onclick="getValue()">GET</button>
+</div>
+
+<div class="box">
+    <button onclick="showCache()">Show Cache</button>
+</div>
+
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+</body>
+</html>
